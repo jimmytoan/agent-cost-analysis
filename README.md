@@ -7,6 +7,7 @@ python3 normalise.py   # lab records -> results/runs.csv (expects the lab repos 
 python3 analyse.py     # -> results/summary.md, results/summary.json
 python3 verify.py      # reproduces figures the labs already published; exits 1 if any differs
 python3 facts.py       # derived numbers quoted in the post
+python3 corrections.py # old vs corrected figures for two published posts
 ```
 
 ## Rules
